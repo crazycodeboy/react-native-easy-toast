@@ -1,30 +1,28 @@
 {
-  "name": "examples",
-  "version": "0.0.1",
+  "name": "easy-toast-modal-example",
+  "version": "1.0.0",
   "private": true,
+  "main": "index.js",
   "scripts": {
-    "android": "react-native run-android",
-    "ios": "react-native run-ios",
-    "start": "react-native start",
-    "test": "jest",
-    "lint": "eslint ."
+    "start": "expo start",
+    "check": "tsc --noEmit --pretty false",
+    "bundle": "expo export --platform all --no-bytecode --max-workers 2"
   },
   "dependencies": {
-    "react": "16.14.0",
-    "react-native": "0.71.1",
-    "react-native-easy-toast": "^1.2.0"
+    "expo": "58.0.17",
+    "react": "19.3.0",
+    "react-native": "0.88.0",
+    "react-native-easy-toast": "2.3.0"
   },
   "devDependencies": {
-    "@babel/core": "^7.8.4",
-    "@babel/runtime": "^7.8.4",
-    "@react-native-community/eslint-config": "^1.1.0",
-    "babel-jest": "^25.1.0",
-    "eslint": "^6.5.1",
-    "jest": "^25.1.0",
-    "metro-react-native-babel-preset": "^0.59.0",
-    "react-test-renderer": "16.13.1"
+    "@babel/core": "7.29.19",
+    "@types/react": "19.3.3",
+    "babel-preset-expo": "58.0.30",
+    "typescript": "5.9.3"
   },
-  "jest": {
-    "preset": "react-native"
+  "overrides": {
+    "@expo/fingerprint": {
+      "minimatch": "11.0.12"
+    }
   }
 }

@@ -4,7 +4,7 @@ Show a short message in React Native with one ref. Use text or JSX on iOS and An
 
 [中文](./README.zh.md) · [npm](https://www.npmjs.com/package/react-native-easy-toast) · [Quick start](#getting-started) · [Toast behind a Modal](#toast-behind-a-modal) · [Two positions](#two-positions) · [API](#api)
 
-**Does the toast only appear after you close a React Native Modal?** Move `<Toast />` inside the modal. [See the Android comparison and copy the fix](#toast-behind-a-modal).
+**Does the toast only appear after you close a React Native Modal?** Move `<Toast />` inside the modal. [Copy the fix](#toast-behind-a-modal) or [try both placements in Expo Go](./examples).
 
 ## Installation
 
@@ -130,7 +130,7 @@ With a mounted ref, call `toast.current?.show(text, duration, onClose, onPress)`
 
 ## Demo
 
-[Original demo](./examples) · [Screenshots](./examples/Screenshots/react-native-easy-toast-screenshots.gif) · [GitHubPopular](https://github.com/crazycodeboy/GitHubPopular)
+[Run the Expo example](./examples) · [App.tsx](./examples/App.tsx) · [Original demo GIF](./examples/Screenshots/react-native-easy-toast-screenshots.gif) · [GitHubPopular](https://github.com/crazycodeboy/GitHubPopular)
 
 ## Contribution
 

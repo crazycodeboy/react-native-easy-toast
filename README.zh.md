@@ -4,7 +4,7 @@
 
 [English](./README.md) · [npm](https://www.npmjs.com/package/react-native-easy-toast) · [快速上手](#快速上手) · [弹窗遮挡](#弹窗遮挡) · [两个位置](#两个位置) · [API](#api)
 
-**React Native Modal 里看不到 Toast，关窗后才出现？** 把 `<Toast />` 移进弹窗。[看 Android 对照截图并复制修复代码](#弹窗遮挡)。
+**React Native Modal 里看不到 Toast，关窗后才出现？** 把 `<Toast />` 移进弹窗。[复制修复代码](#弹窗遮挡)，或在 [Expo Go 里直接对比两种放法](./examples#中文)。
 
 ## 安装
 
@@ -130,7 +130,7 @@ export default function App() {
 
 ## Demo
 
-[原始示例](./examples) · [演示图](./examples/Screenshots/react-native-easy-toast-screenshots.gif) · [GitHubPopular](https://github.com/crazycodeboy/GitHubPopular)
+[运行 Expo 示例](./examples#中文) · [App.tsx](./examples/App.tsx) · [原版演示图](./examples/Screenshots/react-native-easy-toast-screenshots.gif) · [GitHubPopular](https://github.com/crazycodeboy/GitHubPopular)
 
 ## 贡献
 

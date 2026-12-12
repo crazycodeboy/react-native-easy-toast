@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "types": [
+      "react"
+    ],
+    "skipLibCheck": true,
+    "target": "es2022"
+  },
+  "include": [
+    "*.tsx"
+  ],
+  "extends": "expo/tsconfig.base"
+}
